@@ -19,5 +19,5 @@ if __name__ == "__main__":
 
     # Download
     c2c_downloader = downloader.C2CDownloader(params["doc_type"], params["data_directory"])
-    c2c_downloader.load_doc_ids_from_uri(params["filters"])
+    c2c_downloader.load_doc_ids_from_uri(params["filters"], force=params["force"])
     c2c_downloader.download_docs()
