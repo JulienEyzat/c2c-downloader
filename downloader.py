@@ -64,7 +64,7 @@ class C2CDownloader:
         Get a list of c2c document ids from filters.
 
         Parameters:
-            - filters (list): List of filters to apply to download documents
+            - filters (dict): Dictionnary of filters to apply to download documents
               Example of filters:
                 {
                     "qa": "medium,great",

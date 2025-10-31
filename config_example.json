@@ -1,0 +1,11 @@
+{
+    "doc_type": "outings",
+    "data_directory": "../data",
+    "filters": {
+        "qa": "medium,great",
+        "bbox": "390416,5357563,1072016,5974599",
+        "act": "snow_ice_mixed",
+        "date": "2024-01-01,2024-01-31"
+    },
+    "force": false
+}
